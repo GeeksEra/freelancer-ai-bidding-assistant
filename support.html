@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — FL Bidding Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">f</div>
+      <span>FL Bidding Assistant</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#features">Features</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<section class="legal">
+  <div class="container">
+    <h1>Support</h1>
+    <p class="updated">Need help? You're in the right place.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:muhammadasif@buddyboss.com">muhammadasif@buddyboss.com</a></p>
+    <p>Response time: typically within 1–2 business days.</p>
+
+    <h2>Common questions</h2>
+
+    <h3>Where do I get a Claude session cookie?</h3>
+    <p>Open <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> in your browser, sign in, open DevTools (F12) → Application → Cookies → <code>https://claude.ai</code> → copy the value of <code>sessionKey</code>. Paste it into the extension's Settings tab.</p>
+
+    <h3>Does the extension cost anything?</h3>
+    <p>The extension itself is free. You'll need an active <strong>Claude Pro or Max</strong> subscription for AI features (proposal drafting, replies). Claude usage counts against your normal Claude quota.</p>
+
+    <h3>Will my bids get my account banned on Freelancer?</h3>
+    <p>The extension submits bids the same way you would manually — through Freelancer's normal POST endpoint, with realistic typing telemetry events. That said, automated bidding sits in a gray area of Freelancer's terms; use the daily caps and dry-run mode to keep volume reasonable. We are not liable for any account actions Freelancer takes against you.</p>
+
+    <h3>The extension stopped drafting proposals — what happened?</h3>
+    <p>Most likely your claude.ai session cookie expired. Re-grab it from DevTools and paste again. If that doesn't help, claude.ai may have redeployed and changed their API — open an issue and we'll patch.</p>
+
+    <h3>Can I sync settings across devices?</h3>
+    <p>Yes. Sign in with the same Google account on both devices and settings sync automatically via Firebase.</p>
+
+    <h3>Will I lose my settings if I uninstall?</h3>
+    <p>Local data (cookies, cached match scores, trace logs) is deleted on uninstall. Anything synced to Firebase under your Google account is preserved and will return when you reinstall and sign in again.</p>
+
+    <h3>How do I disable auto-apply temporarily?</h3>
+    <p>Settings → Bidding → toggle "Auto-apply" off. Match scoring and proposal drafting continue to work; only the automatic submission stops.</p>
+
+    <h3>I found a bug</h3>
+    <p>Email us with: a description, what you expected, and a copy of the trace export from the Logs tab (the "Export trace" button creates a JSON file with the last 5000 events).</p>
+
+    <h2>Feature requests</h2>
+    <p>We read every request. Email what you'd like to see — concrete examples help.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© 2026 GeeksEra.</div>
+    <div>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

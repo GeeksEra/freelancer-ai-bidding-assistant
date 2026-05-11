@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — FL Bidding Assistant</title>
+<meta name="description" content="Privacy policy for the Freelancer AI Bidding Assistant Chrome extension.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">f</div>
+      <span>FL Bidding Assistant</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#features">Features</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<section class="legal">
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: May 11, 2026</p>
+
+    <p>This Privacy Policy describes how the <strong>Freelancer AI Bidding Assistant</strong> Chrome extension ("we", "us", or "the extension") handles your information. We've designed the extension so that as much of your data as possible never leaves your device.</p>
+
+    <h2>1. Data we collect</h2>
+
+    <h3>1.1 Personally identifiable information</h3>
+    <p>When you sign in with Google, we receive your Google account email and display name. This is used only to identify the Firebase document where your own settings are stored. We do not sell, share, or use this data for marketing.</p>
+
+    <h3>1.2 Authentication information</h3>
+    <p>To make AI requests on your behalf, the extension reads the <code>sessionKey</code> cookie that <code>claude.ai</code> already sets in your browser. This cookie:</p>
+    <ul>
+      <li>Is set by you when you log into claude.ai — we never request your password.</li>
+      <li>Is stored locally in <code>chrome.storage.local</code> and never transmitted to our servers.</li>
+      <li>Is sent only to <code>claude.ai</code> as the request cookie when generating proposals, clarification questions, or message replies.</li>
+    </ul>
+
+    <h3>1.3 User activity</h3>
+    <p>Bid attempts, poll outcomes, match scores, and trace events are stored in <strong>your own Firestore document</strong>, scoped to your authenticated user ID. No other user — including us — has read access by default. This lets you review activity across devices.</p>
+
+    <h3>1.4 Website content</h3>
+    <p>The extension reads the public content of Freelancer.com pages you visit (project descriptions, filter results, your own message threads) and uses that text to draft AI proposals or reply suggestions. This content is sent to claude.ai using your own subscription and is not stored on our servers.</p>
+
+    <h2>2. Data we do NOT collect</h2>
+    <ul>
+      <li><strong>No financial information.</strong> We never read payment methods, bank details, or transaction history.</li>
+      <li><strong>No health information.</strong></li>
+      <li><strong>No personal communications.</strong> Even though the extension can suggest replies on your Freelancer inbox, the replies are drafted in your browser and not stored.</li>
+      <li><strong>No location.</strong></li>
+      <li><strong>No web history.</strong> The extension only reads pages on freelancer.com when you visit them.</li>
+      <li><strong>No analytics, tracking pixels, or telemetry.</strong></li>
+    </ul>
+
+    <h2>3. How AI requests work</h2>
+    <p>Proposal drafting, clarification questions, and reply suggestions are powered by Anthropic's Claude. Requests are sent <strong>directly from your browser to claude.ai</strong>, authenticated with your own session cookie and consuming your own Claude Pro or Max subscription. We do not operate an AI proxy and we do not see the content of these requests.</p>
+
+    <h2>4. Where your data lives</h2>
+    <ul>
+      <li><strong>Local browser storage</strong> (chrome.storage.local) — all your settings, portfolio entries, bid templates, and the claude.ai session cookie. Deleted when you uninstall the extension.</li>
+      <li><strong>Firebase Firestore</strong> — a personal document holding your settings backup, portfolio, and activity history, accessible only to your authenticated account.</li>
+      <li><strong>Anthropic Claude</strong> — your own subscription, used only for AI requests you trigger.</li>
+      <li><strong>ntfy.sh</strong> (optional) — if you opt into phone push notifications, match alerts are sent through ntfy.sh to a topic of your choice.</li>
+    </ul>
+
+    <h2>5. Third-party services</h2>
+    <ul>
+      <li><strong>Google Firebase</strong> (Authentication and Firestore) — for sign-in and cross-device settings sync. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+      <li><strong>Anthropic Claude</strong> — for AI-generated content, called from your browser using your account. See <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>.</li>
+      <li><strong>ntfy.sh</strong> (optional) — for phone push notifications when enabled. See <a href="https://ntfy.sh/docs/privacy/" target="_blank" rel="noopener">ntfy.sh's privacy notes</a>.</li>
+    </ul>
+
+    <h2>6. Sharing &amp; disclosure</h2>
+    <p>We do not sell, rent, or transfer user data to third parties for advertising or marketing. The only data flows are those described above (Firebase for your own sync, Claude for your own AI calls).</p>
+
+    <h2>7. Your rights</h2>
+    <ul>
+      <li><strong>Access</strong> — your Firebase document is readable from any signed-in extension instance.</li>
+      <li><strong>Export</strong> — bid history and trace logs can be exported as JSON/CSV from the Logs tab.</li>
+      <li><strong>Deletion</strong> — uninstall the extension to clear local storage. Email us at <a href="mailto:muhammadasif@buddyboss.com">muhammadasif@buddyboss.com</a> to request deletion of your Firebase document.</li>
+    </ul>
+
+    <h2>8. Children</h2>
+    <p>The extension is not directed at children under 13 and we do not knowingly collect data from them.</p>
+
+    <h2>9. Changes</h2>
+    <p>If the policy changes materially, the "Last updated" date at the top of this page will reflect the change and significant updates will be announced in the extension's release notes.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions, deletion requests, or other privacy concerns: <a href="mailto:muhammadasif@buddyboss.com">muhammadasif@buddyboss.com</a></p>
+
+    <p style="margin-top:48px;font-size:14px;color:var(--text-faint)">Not affiliated with Freelancer.com or Anthropic.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© 2026 GeeksEra.</div>
+    <div>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
